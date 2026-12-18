@@ -1,0 +1,9 @@
+# Note to Kelvin Home Appliances
+
+I built a first-pass Support Review Desk that processes all 24 sample emails, matches exact service-ticket IDs against the supplied field-service export, classifies each request, and prepares a suggested response with a routing decision. The dashboard lets the operations team search and filter the results. The prototype uses deterministic rules rather than an external model so each decision is inspectable and reproducible.
+
+I would not switch on automatic replies to every incoming message by Monday. The sample contains a safety concern involving a burning smell, repeated service failures and a technician-conduct allegation, identity-document data, a supplier invoice, a sales pitch, ambiguous ticket references, refund requests unsupported by the ticket export, and cancellation requests that would change operational state. Those cases need specialist handling. A wrong answer could create safety, privacy, financial, or customer-trust risks. The export is also a snapshot and may be stale by the time an email is answered.
+
+Next, I would connect read-only access to the live ticket system and approved knowledge base, add secure handling for attachments and identity documents, and run the system in draft-only mode. The team would review drafts, edit or reject them, and record reasons. We would measure exact-ticket match rate, escalation precision, factual accuracy, edit rate, and time-to-resolution on a larger labeled sample before considering auto-send for low-risk, high-confidence intents. Every sent reply should be auditable.
+
+The main limitation is that the rules are deliberately conservative and the supplied data lacks refund records, installation policy, and live technician availability. I would add those trusted sources and a reviewer feedback loop before expanding automation.
