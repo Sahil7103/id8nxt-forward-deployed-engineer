@@ -1,6 +1,6 @@
 import unittest
 from pathlib import Path
-from src.processor import process_dataset, extract_ticket, redact_sensitive
+from src.processor import process_dataset, extract_ticket
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -14,7 +14,7 @@ class ProcessorTests(unittest.TestCase):
         results = {r["id"]: r for r in process_dataset(ROOT / "data/sample_inbox.json")}
         self.assertEqual(results["m11"]["review_status"], "urgent_human_review")
         self.assertEqual(results["m08"]["review_status"], "human_review")
-        self.assertNotIn("AADHAAR", results["m08"]["redacted_customer_message"])
+        self.assertNotRegex(results["m08"]["redacted_customer_message"], r"\b\d{4}\s\d{4}\s\d{4}\b")
 
     def test_ambiguous_ticket_is_not_fuzzy_matched(self):
         self.assertIsNone(extract_ticket("SR-4011 status please"))
