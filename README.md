@@ -42,4 +42,4 @@ Connect read-only live ticket and approved knowledge sources, add reviewer feedb
 - Repository: https://github.com/Sahil7103/id8nxt-forward-deployed-engineer
 - Dashboard: https://sahil7103.github.io/id8nxt-forward-deployed-engineer/
 
-The dashboard URL is expected to become live after GitHub Pages deployment succeeds; check the Actions tab for the deployment result.
+To publish: open **Settings → Pages**, choose **GitHub Actions** as the build and deployment source, then rerun the workflow from **Actions → Deploy dashboard to GitHub Pages**. The dashboard URL is live only after that workflow succeeds. Check the Actions tab for the result.
