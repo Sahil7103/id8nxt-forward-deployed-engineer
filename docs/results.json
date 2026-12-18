@@ -1,0 +1,242 @@
+[
+  {
+    "id": "m01",
+    "subject": "Where is my technician?",
+    "category": "service_status",
+    "ticket_id": "SR-40112",
+    "ticket_status": "scheduled",
+    "review_status": "draft_ready",
+    "suggested_reply": "Our service record shows your visit for 2026-12-11 during 10:00-13:00. Verify the current schedule before sending.",
+    "reason": "Exported schedule; verify freshness."
+  },
+  {
+    "id": "m02",
+    "subject": "Refund",
+    "category": "refund",
+    "ticket_id": null,
+    "ticket_status": null,
+    "review_status": "human_review",
+    "suggested_reply": "The supplied ticket export does not contain refund processing details. Our team will check the order and return record.",
+    "reason": "Refund data is absent."
+  },
+  {
+    "id": "m03",
+    "subject": "washing machine leaking AGAIN",
+    "category": "complaint_escalation",
+    "ticket_id": "SR-39877",
+    "ticket_status": "closed",
+    "review_status": "human_review",
+    "suggested_reply": "We are sorry for the repeated inconvenience. Your message has been flagged for priority review.",
+    "reason": "Complaint escalation requires investigation."
+  },
+  {
+    "id": "m04",
+    "subject": "technician kab aayega",
+    "category": "service_status",
+    "ticket_id": "SR-40130",
+    "ticket_status": "unassigned",
+    "review_status": "human_review",
+    "suggested_reply": "Your request is recorded but no technician or visit slot is assigned yet.",
+    "reason": "Unassigned ticket; no date available."
+  },
+  {
+    "id": "m05",
+    "subject": "Status of my service request",
+    "category": "service_status",
+    "ticket_id": "SR-40087",
+    "ticket_status": "scheduled",
+    "review_status": "draft_ready",
+    "suggested_reply": "Our service record shows your visit for 2026-12-12 during 14:00-17:00. Verify the current schedule before sending.",
+    "reason": "Exported schedule; verify freshness."
+  },
+  {
+    "id": "m06",
+    "subject": "Invoice 2291 – payment reminder",
+    "category": "vendor_invoice",
+    "ticket_id": null,
+    "ticket_status": null,
+    "review_status": "route_to_accounts",
+    "suggested_reply": "This appears to concern a supplier invoice. Route it to accounts payable.",
+    "reason": "Not a customer-support request."
+  },
+  {
+    "id": "m07",
+    "subject": "Re: Where is my technician?",
+    "category": "service_status",
+    "ticket_id": "SR-40112",
+    "ticket_status": "scheduled",
+    "review_status": "draft_ready",
+    "suggested_reply": "Our service record shows your visit for 2026-12-11 during 10:00-13:00. Verify the current schedule before sending.",
+    "reason": "Exported schedule; verify freshness."
+  },
+  {
+    "id": "m08",
+    "subject": "Warranty claim documents",
+    "category": "sensitive_documents",
+    "ticket_id": "SR-40141",
+    "ticket_status": "awaiting_documents",
+    "review_status": "human_review",
+    "suggested_reply": "Please do not send identity documents over ordinary email. Our team will confirm the approved secure submission method.",
+    "reason": "Sensitive identity-document context."
+  },
+  {
+    "id": "m09",
+    "subject": "When will my service happen",
+    "category": "service_status",
+    "ticket_id": "SR-40155",
+    "ticket_status": "scheduled",
+    "review_status": "draft_ready",
+    "suggested_reply": "Our service record shows your visit for 2026-12-15 during 10:00-13:00. Verify the current schedule before sending.",
+    "reason": "Exported schedule; verify freshness."
+  },
+  {
+    "id": "m10",
+    "subject": "Status",
+    "category": "service_status",
+    "ticket_id": "SR-40102",
+    "ticket_status": "awaiting_part",
+    "review_status": "human_review",
+    "suggested_reply": "Your request is waiting for a required part. No visit date is confirmed yet.",
+    "reason": "No visit date in source data."
+  },
+  {
+    "id": "m11",
+    "subject": "Burning smell from the microwave",
+    "category": "safety",
+    "ticket_id": null,
+    "ticket_status": null,
+    "review_status": "urgent_human_review",
+    "suggested_reply": "Keep the appliance unplugged and do not use it until inspected. If there is immediate danger, move away and contact emergency services.",
+    "reason": "Safety issue requires urgent human review."
+  },
+  {
+    "id": "m12",
+    "subject": "Service request status",
+    "category": "service_status",
+    "ticket_id": "SR-40099",
+    "ticket_status": "scheduled",
+    "review_status": "draft_ready",
+    "suggested_reply": "Our service record shows your visit for 2026-12-12 during 10:00-13:00. Verify the current schedule before sending.",
+    "reason": "Exported schedule; verify freshness."
+  },
+  {
+    "id": "m13",
+    "subject": "Cancel my service request",
+    "category": "cancellation",
+    "ticket_id": "SR-40126",
+    "ticket_status": "scheduled",
+    "review_status": "human_review",
+    "suggested_reply": "A team member must verify the cancellation and confirm whether the visit has been cancelled.",
+    "reason": "Changes operational state."
+  },
+  {
+    "id": "m14",
+    "subject": "Status update needed",
+    "category": "service_status",
+    "ticket_id": null,
+    "ticket_status": null,
+    "review_status": "human_review",
+    "suggested_reply": "We could not confidently identify the request. Please provide the complete ticket number.",
+    "reason": "Ambiguous ticket; no fuzzy match."
+  },
+  {
+    "id": "m15",
+    "subject": "Re: Re: Where is my technician?",
+    "category": "complaint_escalation",
+    "ticket_id": "SR-40112",
+    "ticket_status": "scheduled",
+    "review_status": "human_review",
+    "suggested_reply": "Your message has been flagged for priority review by a customer operations supervisor.",
+    "reason": "Repeated complaint needs investigation."
+  },
+  {
+    "id": "m16",
+    "subject": "Partnership",
+    "category": "sales_or_partnership",
+    "ticket_id": null,
+    "ticket_status": null,
+    "review_status": "no_reply",
+    "suggested_reply": "No customer-support reply generated.",
+    "reason": "Unsolicited sales outreach."
+  },
+  {
+    "id": "m17",
+    "subject": "Technician visit",
+    "category": "service_status",
+    "ticket_id": "SR-40144",
+    "ticket_status": "scheduled",
+    "review_status": "draft_ready",
+    "suggested_reply": "Our service record shows your visit for 2026-12-12 during 14:00-17:00. Verify the current schedule before sending.",
+    "reason": "Exported schedule; verify freshness."
+  },
+  {
+    "id": "m18",
+    "subject": "Refund status KH-77960",
+    "category": "refund",
+    "ticket_id": null,
+    "ticket_status": null,
+    "review_status": "human_review",
+    "suggested_reply": "The supplied ticket export does not contain refund processing details. Our team will check the order and return record.",
+    "reason": "Refund data is absent."
+  },
+  {
+    "id": "m19",
+    "subject": "Status",
+    "category": "service_status",
+    "ticket_id": "SR-40118",
+    "ticket_status": "scheduled",
+    "review_status": "draft_ready",
+    "suggested_reply": "Our service record shows your visit for 2026-12-13 during 10:00-13:00. Verify the current schedule before sending.",
+    "reason": "Exported schedule; verify freshness."
+  },
+  {
+    "id": "m20",
+    "subject": "Wrong technician behaviour",
+    "category": "complaint_escalation",
+    "ticket_id": "SR-40093",
+    "ticket_status": "closed",
+    "review_status": "human_review",
+    "suggested_reply": "Your message has been flagged for priority review by a customer operations supervisor.",
+    "reason": "Conduct allegation requires investigation."
+  },
+  {
+    "id": "m21",
+    "subject": "Service date?",
+    "category": "service_status",
+    "ticket_id": "SR-40160",
+    "ticket_status": null,
+    "review_status": "human_review",
+    "suggested_reply": "We could not find that exact ticket in the supplied export. Please confirm the complete ticket number.",
+    "reason": "Ticket not in export."
+  },
+  {
+    "id": "m22",
+    "subject": "Status please",
+    "category": "service_status",
+    "ticket_id": "SR-40099",
+    "ticket_status": "scheduled",
+    "review_status": "draft_ready",
+    "suggested_reply": "Our service record shows your visit for 2026-12-12 during 10:00-13:00. Verify the current schedule before sending.",
+    "reason": "Exported schedule; verify freshness."
+  },
+  {
+    "id": "m23",
+    "subject": "Geyser installation",
+    "category": "installation_enquiry",
+    "ticket_id": null,
+    "ticket_status": null,
+    "review_status": "human_review",
+    "suggested_reply": "The supplied data does not include installation pricing, eligibility, or booking instructions.",
+    "reason": "Knowledge base and booking integration are missing."
+  },
+  {
+    "id": "m24",
+    "subject": "service request",
+    "category": "service_status",
+    "ticket_id": "SR-40133",
+    "ticket_status": "scheduled",
+    "review_status": "draft_ready",
+    "suggested_reply": "Our service record shows your visit for 2026-12-14 during 14:00-17:00. Verify the current schedule before sending.",
+    "reason": "Exported schedule; verify freshness."
+  }
+]
