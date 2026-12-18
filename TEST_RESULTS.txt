@@ -1,0 +1,4 @@
+Ran 3 tests: OK
+- test_all_24_messages_processed_and_ids_unique
+- test_ambiguous_ticket_is_not_fuzzy_matched
+- test_safety_and_sensitive_data_are_never_auto_sent
